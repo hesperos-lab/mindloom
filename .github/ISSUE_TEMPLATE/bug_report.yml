@@ -1,0 +1,46 @@
+name: Bug Report / 问题反馈
+description: Report a bug in MindLoom for Obsidian (please do not post license keys or private notes)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请勿粘贴授权码、分享密码或私人知识库原文。
+        Please do not include license keys, share passcodes, tokens, or private notes.
+  - type: input
+    id: mindloom-version
+    attributes:
+      label: MindLoom 版本 / Version
+      placeholder: "e.g. 1.4.1"
+    validations:
+      required: true
+  - type: input
+    id: obsidian-version
+    attributes:
+      label: Obsidian / OS 版本
+      placeholder: "e.g. Obsidian 1.7.7 / macOS 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: 相关模块 / Module
+      options:
+        - Mind Map / Canvas (脑图与画布)
+        - Multi-View Table (.table.md)
+        - Flowchart (.flow.md)
+        - Encrypted Share / Export
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Description & Steps to Reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: 截图或最小复现示例（可选）/ Screenshots or Repro
