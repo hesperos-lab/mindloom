@@ -1,12 +1,12 @@
-# MindLoom for Obsidian
+# MindLoom for Obsidian — AI Mind Map, Flowchart, Swimlane & Smart Table Studio
 
-> **Closed-source Plugin Notice / 闭源插件说明**
+> **官网 / Official Website**: [mindloom.hesperosai.com](https://mindloom.hesperosai.com/) · **中文官网 / 解决方案**: [mindloom.hesperosai.com/zh/](https://mindloom.hesperosai.com/zh/) · **国内加速站**: [mindloom.sukli.top](https://mindloom.sukli.top/)
 >
-> MindLoom is a **closed-source** commercial plugin distributed as compiled release artifacts (`main.js`, `manifest.json`, `styles.css`). This public repository hosts official releases, documentation, and the issue tracker only. Official Obsidian Community Plugin reviewers may request read-only access to the dedicated review snapshot repository upon submission.
+> **Closed-source Plugin Notice / 闭源插件说明**: MindLoom is a **closed-source** commercial plugin distributed as compiled release artifacts (`main.js`, `manifest.json`, `styles.css`). This public repository hosts official releases, documentation, and the issue tracker only. Official Obsidian Community Plugin reviewers may request read-only access to the dedicated review snapshot repository upon submission.
 
-MindLoom brings a fluid outliner, spatial mind map canvas (20 layouts), Kanban & multi-view `.table.md` tables, editable `.flow.md` flowcharts, 18 bilingual templates, and HD export directly into Obsidian.
+MindLoom is an all-in-one local-first visual workspace for **Obsidian** (and standalone desktop): **20-layout Mind Maps**, **63-shape Pro Flowcharts** (Mermaid / PlantUML split pane), **Linked Swimlane Whiteboards**, and **7-View Smart Tables** (`.table.md` with Gantt timelines, Kanban & formulas), plus **Zotero Assistant** research bridge and 93+ templates.
 
-MindLoom 是面向 Obsidian 的流畅大纲、空间脑图画布（20 种布局）、多维表格（`.table.md`）、流程图（`.flow.md`）与高清导出工作台。
+**MindLoom** 是专为 **Obsidian** 与独立桌面打造的本地优先四合一空间视觉工作室：**AI 思维导图（20 种布局）**、**63 图形专业流程图（Mermaid / PlantUML 分栏）**、**联动泳道白板**与 **7 视图多维表格（`.table.md`，含交互甘特排期与公式）**，支持 XMind/幕布无损导入、Zotero 文献矩阵同步与 120Hz 丝滑拖拽。
 
 ---
 
@@ -59,5 +59,6 @@ MindLoom 是面向 Obsidian 的流畅大纲、空间脑图画布（20 种布局�
 ## Support & Feedback / 问题反馈
 
 - **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/hesperos-lab/mindloom/issues)
-- **Website**: https://mindloom.hesperosai.com
+- **Official Website (EN / 中文)**: [https://mindloom.hesperosai.com/](https://mindloom.hesperosai.com/) · [https://mindloom.hesperosai.com/zh/](https://mindloom.hesperosai.com/zh/)
+- **Hesperos Ecosystem**: [Hesperos Home](https://hesperosai.com/) · [Zotero Assistant](https://za.hesperosai.com/) · [WikiLoom (Free Open-Source)](https://github.com/hesperos-lab/wikiloom) · [WePress](https://wepress.sukli.top/)
 - **Support Email**: support@hesperosai.com
