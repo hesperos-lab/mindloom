@@ -34,6 +34,14 @@
 
 ---
 
+## Remote MCP & AI Agents / 远程 MCP 与 AI 智能体接入
+
+- **Global Streamable-HTTP MCP (Claude / ChatGPT / Codex / Antigravity)**: `https://mcp.hesperosai.com/mindloom/mcp` · Omni Suite: `https://mcp.hesperosai.com/mcp`
+- **Mainland China High-Speed MCP (Tencent WorkBuddy / 国内高速直连)**: `https://mcp.sukli.top/mindloom/mcp`
+- **6 Cloud MCP Tools**: Generate `.mind.md` mind maps (`mindloom_create_mindmap`), flowcharts/swimlanes (`mindloom_create_diagram`), PRISMA 2020 / CONSORT 2010 / forest plots / Kaplan-Meier figures (`mindloom_create_science_figure`), `.table.md` workbooks (`mindloom_create_smart_table`), editable 16:9 `.pptx` slide decks (`mindloom_export_pptx`), and 3:4 social card carousels (`mindloom_export_social_cards`) with 1-click `mindloom://open` Desktop Studio handoff.
+
+---
+
 ## Privacy / 隐私与数据说明
 
 - **Local-First / 100% 本地优先**：所有脑图、大纲、流程图、多维表格与高清导出均在你本机 Obsidian 库内完成，不扫描或静默上传无关笔记。
@@ -44,6 +52,6 @@
 ## Support & Ecosystem / 问题反馈与生态
 
 - **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/hesperos-lab/mindloom/issues)
-- **Official Website**: [mindloom.hesperosai.com](https://mindloom.hesperosai.com/) · [中文官网](https://mindloom.hesperosai.com/zh/)
-- **Hesperos Ecosystem**: [Hesperos Home](https://hesperosai.com/) · [Zotero Assistant](https://za.hesperosai.com/) · [WikiLoom](https://github.com/hesperos-lab/wikiloom) · [WePress](https://wepress.sukli.top/)
+- **Official Website**: [mindloom.hesperosai.com](https://mindloom.hesperosai.com/) · [中文官网](https://mindloom.hesperosai.com/zh/) · [国内高速站](https://mindloom.sukli.top/)
+- **Hesperos Ecosystem**: [Hesperos Home](https://hesperosai.com/) · [Zotero Assistant](https://za.hesperosai.com/) · [WikiLoom (MIT)](https://github.com/hesperos-lab/wikiloom) · [WePress](https://wepress.sukli.top/) · [Lumno Ultra (GPL-3.0)](https://github.com/hesperos-lab/lumno-ultra)
 - **Support**: support@hesperosai.com
