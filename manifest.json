@@ -1,10 +1,10 @@
 {
   "id": "mindloom",
   "name": "MindLoom",
-  "version": "1.4.11",
+  "version": "1.7.1",
   "minAppVersion": "1.4.0",
   "description": "Build spatial mind maps (20 layouts), fluid outliners, Kanban tables, and editable flowcharts with 18 bilingual templates and HD export (Closed source).",
-  "author": "MindLoom",
+  "author": "云起",
   "authorUrl": "https://mindloom.hesperosai.com",
   "isDesktopOnly": false
 }
